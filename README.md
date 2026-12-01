@@ -2,20 +2,20 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.7.0
+## Novidades da versão 1.8.0
 
-- Legendas mais sincronizadas com a fala: a palavra não aparece mais antes de ser dita (vale para vídeos novos e para os que você processar de novo).
-- Na escolha de fonte, cada fonte aparece escrita com ela mesma, e dá para procurar pelo nome.
+- Zoom automático mais natural: o enquadramento muda entre uma ideia e outra (no corte, no fim de uma frase ou numa pausa), nunca no meio de uma palavra, e cada enquadramento dura pelo menos 2 segundos.
+- Corrigido: no CapCut, a fala aparecia duas vezes (no vídeo e na trilha de áudio) e ficava levemente fora de sincronia depois dos cortes.
 
 ## Baixar
 
-Versão atual: **1.7.0** · [todas as versões](../../releases)
+Versão atual: **1.8.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.7.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.7.0/Capta-1.7.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.7.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.7.0/Capta-1.7.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.7.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.7.0/Capta-1.7.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-1.8.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-1.8.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-1.8.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -28,6 +28,11 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.7.0
+
+- Legendas mais sincronizadas com a fala: a palavra não aparece mais antes de ser dita (vale para vídeos novos e para os que você processar de novo).
+- Na escolha de fonte, cada fonte aparece escrita com ela mesma, e dá para procurar pelo nome.
 
 ### 1.6.0
 
