@@ -2,25 +2,20 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.5.0
+## Novidades da versão 1.5.1
 
-- 5 estilos novos de legenda: Brasa, Karaokê, Marca-texto, Neon e Minúsculo.
-- Brasa: texto creme com a palavra-chave em laranja, e cada palavra entra desfocada e fica nítida.
-- Karaokê: cada palavra acende na hora em que é falada.
-- Marca-texto: a palavra de destaque ganha uma caixa colorida atrás.
-- Neon: letras com brilho colorido, para vídeos escuros.
-- Minúsculo: tudo em letra minúscula, limpo e moderno.
-- Use suas fontes: na etapa Legenda, escolha uma fonte instalada no computador ou um arquivo .ttf/.otf para o texto e para o destaque. Ela vai junto para o vídeo e para o CapCut.
+- Os cartões de estilo agora mostram a animação de verdade de cada legenda, em loop, antes de você escolher.
+- Corrigido: nos cartões, as palavras apareciam grudadas e o estilo Lima ficava cortado na borda.
 
 ## Baixar
 
-Versão atual: **1.5.0** · [todas as versões](../../releases)
+Versão atual: **1.5.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.5.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.5.0/Capta-1.5.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.5.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.5.0/Capta-1.5.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.5.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.5.0/Capta-1.5.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-1.5.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.5.1/Capta-1.5.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-1.5.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.5.1/Capta-1.5.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-1.5.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.5.1/Capta-1.5.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -33,6 +28,16 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.5.0
+
+- 5 estilos novos de legenda: Brasa, Karaokê, Marca-texto, Neon e Minúsculo.
+- Brasa: texto creme com a palavra-chave em laranja, e cada palavra entra desfocada e fica nítida.
+- Karaokê: cada palavra acende na hora em que é falada.
+- Marca-texto: a palavra de destaque ganha uma caixa colorida atrás.
+- Neon: letras com brilho colorido, para vídeos escuros.
+- Minúsculo: tudo em letra minúscula, limpo e moderno.
+- Use suas fontes: na etapa Legenda, escolha uma fonte instalada no computador ou um arquivo .ttf/.otf para o texto e para o destaque. Ela vai junto para o vídeo e para o CapCut.
 
 ### 1.4.0
 
