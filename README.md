@@ -2,20 +2,22 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.8.0
+## Novidades da versão 1.9.0
 
-- Zoom automático mais natural: o enquadramento muda entre uma ideia e outra (no corte, no fim de uma frase ou numa pausa), nunca no meio de uma palavra, e cada enquadramento dura pelo menos 2 segundos.
-- Corrigido: no CapCut, a fala aparecia duas vezes (no vídeo e na trilha de áudio) e ficava levemente fora de sincronia depois dos cortes.
+- Novo estilo Encaixe: a palavra de apoio pequena se encaixa em cima da palavra-chave grande em serifa itálica, no lado em que há espaço.
+- Novo estilo Blocos: cada frase vira um bloco, com o apoio pequeno em cima e a palavra principal grande embaixo, linhas bem juntas.
+- Brasa refeito: a frase cresce sempre centralizada; quando entra uma palavra nova, as anteriores deslizam para o lado.
+- As frases desses estilos terminam na palavra mais forte, para ela ganhar o destaque.
 
 ## Baixar
 
-Versão atual: **1.8.0** · [todas as versões](../../releases)
+Versão atual: **1.9.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.8.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.8.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.8.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.8.0/Capta-1.8.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-1.9.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-1.9.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-1.9.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -28,6 +30,11 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.8.0
+
+- Zoom automático mais natural: o enquadramento muda entre uma ideia e outra (no corte, no fim de uma frase ou numa pausa), nunca no meio de uma palavra, e cada enquadramento dura pelo menos 2 segundos.
+- Corrigido: no CapCut, a fala aparecia duas vezes (no vídeo e na trilha de áudio) e ficava levemente fora de sincronia depois dos cortes.
 
 ### 1.7.0
 
