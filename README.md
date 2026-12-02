@@ -2,22 +2,19 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.9.0
+## Novidades da versão 1.9.1
 
-- Novo estilo Encaixe: a palavra de apoio pequena se encaixa em cima da palavra-chave grande em serifa itálica, no lado em que há espaço.
-- Novo estilo Blocos: cada frase vira um bloco, com o apoio pequeno em cima e a palavra principal grande embaixo, linhas bem juntas.
-- Brasa refeito: a frase cresce sempre centralizada; quando entra uma palavra nova, as anteriores deslizam para o lado.
-- As frases desses estilos terminam na palavra mais forte, para ela ganhar o destaque.
+- Legendas no tempo certo mesmo com quem fala rápido: a animação de entrada encurta sozinha quando as palavras vêm coladas, e a palavra já está legível no instante em que é dita.
 
 ## Baixar
 
-Versão atual: **1.9.0** · [todas as versões](../../releases)
+Versão atual: **1.9.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.9.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.9.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.9.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.0/Capta-1.9.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-1.9.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-1.9.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-1.9.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -30,6 +27,13 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.9.0
+
+- Novo estilo Encaixe: a palavra de apoio pequena se encaixa em cima da palavra-chave grande em serifa itálica, no lado em que há espaço.
+- Novo estilo Blocos: cada frase vira um bloco, com o apoio pequeno em cima e a palavra principal grande embaixo, linhas bem juntas.
+- Brasa refeito: a frase cresce sempre centralizada; quando entra uma palavra nova, as anteriores deslizam para o lado.
+- As frases desses estilos terminam na palavra mais forte, para ela ganhar o destaque.
 
 ### 1.8.0
 
