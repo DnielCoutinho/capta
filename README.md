@@ -2,19 +2,23 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.9.1
+## Novidades da versão 1.9.2
 
-- Legendas no tempo certo mesmo com quem fala rápido: a animação de entrada encurta sozinha quando as palavras vêm coladas, e a palavra já está legível no instante em que é dita.
+- Novo estilo Editorial: uma ou duas palavras por vez, discretas; de vez em quando uma palavra-chave grande em serifa, que pisca ao entrar e ganha um brilho que passa.
+- Brasa mais fluido: a frase aparece em duas linhas, cada palavra sobe de baixo enquanto sai do desfoque, e as anteriores deslizam freando suave.
+- Animações com mola de verdade: nos estilos em que a palavra cresce e assenta (Impacto, Lima, Adesivo, Uma por vez, Pincel, Luxo), ela quica de forma natural.
+- Karaokê: além de acender, a palavra falada dá um pulinho.
+- A legenda fica sempre na área segura do TikTok, Reels e Shorts, longe da descrição e dos botões.
 
 ## Baixar
 
-Versão atual: **1.9.1** · [todas as versões](../../releases)
+Versão atual: **1.9.2** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.9.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.9.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.9.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.1/Capta-1.9.1-mac-x64.dmg) |
+| Windows 64 bits | [Capta-1.9.2-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.9.2/Capta-1.9.2-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-1.9.2-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.2/Capta-1.9.2-mac-arm64.dmg) |
+| Mac Intel | [Capta-1.9.2-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.9.2/Capta-1.9.2-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -27,6 +31,10 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.9.1
+
+- Legendas no tempo certo mesmo com quem fala rápido: a animação de entrada encurta sozinha quando as palavras vêm coladas, e a palavra já está legível no instante em que é dita.
 
 ### 1.9.0
 
