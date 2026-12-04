@@ -2,26 +2,26 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 1.10.0
+## Novidades da versão 2.0.0
 
-- Editor de legenda: ajuste contorno, sombra, fundo (por palavra ou atrás da frase), espaço entre letras e linhas, maiúsculas e a animação de entrada, com prévia ao vivo. Tudo entra em "Salvar como meu estilo".
-- Na revisão, escolha a cor e o tamanho de uma palavra específica.
-- Título de gancho: uma frase no alto da tela nos primeiros segundos (escreva a sua ou use a primeira frase do vídeo).
-- Emojis automáticos acima da legenda quando a palavra-chave pede ("dinheiro" 💰, "tempo" ⏰).
-- Zoom suave: a câmera aproxima devagar entre uma ideia e outra (opção "Seco / Suave" em Extras).
-- Karaokê com preenchimento contínuo: a cor vai pintando a palavra enquanto ela é dita.
-- Exportar só a legenda com fundo transparente (ProRes 4444), para usar em outro editor, e legenda em VTT.
-- Atualizar as legendas de um projeto do CapCut que você já editou: o Capta troca só as legendas, no tempo da sua edição.
+- Visual novo, mais organizado e fácil de entender, com as mesmas cores do Capta.
+- Nova ordem: Vídeo, Cortes e zoom, Abertura e destaques, Legenda, Revisar e Exportar.
+- O vídeo começa a ser preparado assim que você o escolhe, e cada passo mostra a porcentagem.
+- Legenda: a prévia fica fixa ao lado das opções e mostra cada mudança na hora, com abas para estilo, texto, contorno, sombra, fundo, animação e posição.
+- Cortes e zoom explicados, e "Onde você vai postar?" mostra como o vídeo fica em cada formato.
+- Na primeira abertura, o Capta instala tudo numa janela só, com barra de progresso, antes de liberar o app.
+- Seus trabalhos aparecem na tela inicial com a miniatura do vídeo.
+- Num vídeo novo, efeito sonoro e números que sobem começam desligados: você liga se quiser.
 
 ## Baixar
 
-Versão atual: **1.10.0** · [todas as versões](../../releases)
+Versão atual: **2.0.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-1.10.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v1.10.0/Capta-1.10.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-1.10.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.10.0/Capta-1.10.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-1.10.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v1.10.0/Capta-1.10.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.0.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.0.0/Capta-2.0.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.0.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.0.0/Capta-2.0.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.0.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.0.0/Capta-2.0.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -34,6 +34,17 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 1.10.0
+
+- Editor de legenda: ajuste contorno, sombra, fundo (por palavra ou atrás da frase), espaço entre letras e linhas, maiúsculas e a animação de entrada, com prévia ao vivo. Tudo entra em "Salvar como meu estilo".
+- Na revisão, escolha a cor e o tamanho de uma palavra específica.
+- Título de gancho: uma frase no alto da tela nos primeiros segundos (escreva a sua ou use a primeira frase do vídeo).
+- Emojis automáticos acima da legenda quando a palavra-chave pede ("dinheiro" 💰, "tempo" ⏰).
+- Zoom suave: a câmera aproxima devagar entre uma ideia e outra (opção "Seco / Suave" em Extras).
+- Karaokê com preenchimento contínuo: a cor vai pintando a palavra enquanto ela é dita.
+- Exportar só a legenda com fundo transparente (ProRes 4444), para usar em outro editor, e legenda em VTT.
+- Atualizar as legendas de um projeto do CapCut que você já editou: o Capta troca só as legendas, no tempo da sua edição.
 
 ### 1.9.2
 
