@@ -2,20 +2,22 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.2
+## Novidades da versão 2.1.3
 
-- Abrir um vídeo da lista agora começa sempre no passo 2 (Cortes e zoom) e segue a ordem, sem pular para a Legenda.
-- No Mac, os botões de fechar e minimizar ficam dentro da barra lateral, sem encostar na borda.
+- CapCut: a fala não sai mais duplicada; a trilha do vídeo vem com o som desligado.
+- CapCut: o zoom suave agora aparece suave de verdade.
+- CapCut: as letras não têm mais as "rachaduras" finas no meio.
+- CapCut: as entradas rápidas das palavras (como no Uma por vez) ficaram mais visíveis.
 
 ## Baixar
 
-Versão atual: **2.1.2** · [todas as versões](../../releases)
+Versão atual: **2.1.3** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.2-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.2/Capta-2.1.2-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.2-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.2/Capta-2.1.2-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.2-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.2/Capta-2.1.2-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.1.3-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.3-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.1.3-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -28,6 +30,11 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.2
+
+- Abrir um vídeo da lista agora começa sempre no passo 2 (Cortes e zoom) e segue a ordem, sem pular para a Legenda.
+- No Mac, os botões de fechar e minimizar ficam dentro da barra lateral, sem encostar na borda.
 
 ### 2.1.1
 
