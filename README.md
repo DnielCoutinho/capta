@@ -2,24 +2,19 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.0
+## Novidades da versão 2.1.1
 
-- Estilo Blocos refeito: palavras pequenas em cima, a palavra principal grande e dourada no meio e o fim da frase embaixo, cada frase numa arrumação diferente.
-- Estilo Editorial melhorado: o fim da frase aparece em itálico embaixo da palavra grande, e algumas palavras ganham serifa.
-- O app pergunta antes de fazer algo que leva tempo ou apaga: trocar o idioma, parar a preparação ou a exportação, voltar o estilo ao padrão.
-- A exportação continua se você trocar de tela, com porcentagem, tempo que falta e aviso na barra lateral.
-- Os passos só ficam marcados com ✓ depois que você passa por eles.
-- Visual mais limpo: o laranja fica só no botão principal e a interface usa a fonte do Capta.
+- Corrigido: no Mac, a janela do Capta voltou a poder ser arrastada pela faixa de cima e pela barra lateral.
 
 ## Baixar
 
-Versão atual: **2.1.0** · [todas as versões](../../releases)
+Versão atual: **2.1.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.0/Capta-2.1.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.0/Capta-2.1.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.0/Capta-2.1.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.1.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.1/Capta-2.1.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.1/Capta-2.1.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.1.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.1/Capta-2.1.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -32,6 +27,15 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.0
+
+- Estilo Blocos refeito: palavras pequenas em cima, a palavra principal grande e dourada no meio e o fim da frase embaixo, cada frase numa arrumação diferente.
+- Estilo Editorial melhorado: o fim da frase aparece em itálico embaixo da palavra grande, e algumas palavras ganham serifa.
+- O app pergunta antes de fazer algo que leva tempo ou apaga: trocar o idioma, parar a preparação ou a exportação, voltar o estilo ao padrão.
+- A exportação continua se você trocar de tela, com porcentagem, tempo que falta e aviso na barra lateral.
+- Os passos só ficam marcados com ✓ depois que você passa por eles.
+- Visual mais limpo: o laranja fica só no botão principal e a interface usa a fonte do Capta.
 
 ### 2.0.1
 
