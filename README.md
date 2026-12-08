@@ -2,20 +2,21 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.5
+## Novidades da versão 2.1.6
 
-- Corrigido: "Atualizar legendas" agora aparece no CapCut também em projetos que você já abriu e editou lá (antes o Capta trocava as legendas, mas o CapCut abria a versão antiga).
-- Projetos gerados e atualizados pelo Capta ficam em dia com a timeline que o CapCut abre.
+- CapCut: as animações das legendas (o pulinho e o fade de cada palavra) agora aparecem de verdade; antes o CapCut as ignorava.
+- CapCut: o zoom suave também passa a funcionar. Gere um "Projeto novo" para ele valer.
+- "Atualizar legendas" já deixa as legendas com a animação certa.
 
 ## Baixar
 
-Versão atual: **2.1.5** · [todas as versões](../../releases)
+Versão atual: **2.1.6** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.5-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.5/Capta-2.1.5-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.5-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.5/Capta-2.1.5-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.5-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.5/Capta-2.1.5-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.1.6-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.6/Capta-2.1.6-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.6-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.6/Capta-2.1.6-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.1.6-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.6/Capta-2.1.6-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -28,6 +29,11 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.5
+
+- Corrigido: "Atualizar legendas" agora aparece no CapCut também em projetos que você já abriu e editou lá (antes o Capta trocava as legendas, mas o CapCut abria a versão antiga).
+- Projetos gerados e atualizados pelo Capta ficam em dia com a timeline que o CapCut abre.
 
 ### 2.1.4
 
