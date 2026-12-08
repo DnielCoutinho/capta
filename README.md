@@ -2,22 +2,21 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.3
+## Novidades da versão 2.1.4
 
-- CapCut: a fala não sai mais duplicada; a trilha do vídeo vem com o som desligado.
-- CapCut: o zoom suave agora aparece suave de verdade.
-- CapCut: as letras não têm mais as "rachaduras" finas no meio.
-- CapCut: as entradas rápidas das palavras (como no Uma por vez) ficaram mais visíveis.
+- Agora você coloca a legenda onde quiser: arraste na prévia para cima, para baixo e para os lados, ou use a aba Posição.
+- A prévia mostra as faixas onde o TikTok, Reels e Shorts põem a descrição e os botões, e avisa quando a legenda está em cima delas (sem impedir).
+- O vídeo exportado e o projeto do CapCut usam o mesmo lugar que a prévia.
 
 ## Baixar
 
-Versão atual: **2.1.3** · [todas as versões](../../releases)
+Versão atual: **2.1.4** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.3-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.3-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.3-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.3/Capta-2.1.3-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.1.4-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.4/Capta-2.1.4-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.4-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.4/Capta-2.1.4-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.1.4-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.4/Capta-2.1.4-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -30,6 +29,13 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.3
+
+- CapCut: a fala não sai mais duplicada; a trilha do vídeo vem com o som desligado.
+- CapCut: o zoom suave agora aparece suave de verdade.
+- CapCut: as letras não têm mais as "rachaduras" finas no meio.
+- CapCut: as entradas rápidas das palavras (como no Uma por vez) ficaram mais visíveis.
 
 ### 2.1.2
 
