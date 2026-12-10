@@ -2,20 +2,22 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.7
+## Novidades da versão 2.1.8
 
-- Corrigido: a legenda não fica mais parada na tela depois que a pessoa para de falar quando há música ou ruído de fundo.
-- Corrigido: as opções de cortes e vícios de fala que você muda enquanto o vídeo está sendo preparado não voltam mais ao padrão.
+- Novo: dá para editar a frase inteira na revisão (botão "✎ Frase"). Tire o espaço entre "R$" e o valor, apague uma palavra ou reescreva; a voz e os tempos não mudam.
+- A aba "Contorno, sombra e fundo" ficou como a do CapCut: cada bloco liga e desliga, e a prévia mostra só o que está ligado.
+- Corrigido: escolher a cor do contorno ligava um contorno sem avisar.
+- Na etapa Legenda, a prévia do vídeo ficou bem maior e as telas se ajustam melhor ao tamanho da janela.
 
 ## Baixar
 
-Versão atual: **2.1.7** · [todas as versões](../../releases)
+Versão atual: **2.1.8** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.7-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.7/Capta-2.1.7-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.7-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.7/Capta-2.1.7-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.7-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.7/Capta-2.1.7-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.1.8-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.8/Capta-2.1.8-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.8-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.8/Capta-2.1.8-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.1.8-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.8/Capta-2.1.8-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -28,6 +30,11 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.7
+
+- Corrigido: a legenda não fica mais parada na tela depois que a pessoa para de falar quando há música ou ruído de fundo.
+- Corrigido: as opções de cortes e vícios de fala que você muda enquanto o vídeo está sendo preparado não voltam mais ao padrão.
 
 ### 2.1.6
 
