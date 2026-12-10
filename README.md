@@ -2,22 +2,25 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.1.9
+## Novidades da versão 2.2.0
 
-- Corrigido: na revisão, o vídeo parava perto dos 21 s e pulava para o fim. Agora toca inteiro.
-- Revisar: clicar numa frase toca a frase, com a pessoa falando e a legenda por cima. A prévia do vídeo ficou maior.
-- "Ver o vídeo inteiro pronto" gera o vídeo todo (antes eram só 20 s).
-- Legenda: a prévia agora passa por todas as frases em sequência (ou repete só uma, pelo botão ao lado do play).
+- Legendas bem mais certas em vídeos com preços e números: o Capta agora conta o tempo que leva para falar "oitenta e três mil e novecentos" (antes contava só o tamanho do texto, e as palavras seguintes apareciam adiantadas). Reprocese vídeos antigos para valer.
+- Corrigido: a legenda não fica mais parada na tela depois que a pessoa para de falar quando há música ou ruído de fundo.
+- Corrigido: as opções de cortes e vícios de fala que você muda enquanto o vídeo está sendo preparado não voltam mais ao padrão.
+- Novo: dá para editar a frase inteira na revisão (botão "✎ Frase"): tirar o espaço entre "R$" e o valor, apagar uma palavra ou reescrever. A voz e os tempos não mudam.
+- Contorno, sombra e fundo ficaram como no CapCut: cada bloco liga e desliga, e a prévia mostra só o que está ligado. Escolher a cor do contorno não liga mais um contorno sozinho.
+- Revisar: o vídeo toca inteiro (antes parava perto dos 21 s), clicar numa frase toca a frase, e a prévia ficou maior. "Ver o vídeo inteiro pronto" gera o vídeo todo.
+- Legenda: a prévia passa por todas as frases em sequência, e a tela se ajusta melhor ao tamanho da janela.
 
 ## Baixar
 
-Versão atual: **2.1.9** · [todas as versões](../../releases)
+Versão atual: **2.2.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.1.9-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.1.9/Capta-2.1.9-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.1.9-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.9/Capta-2.1.9-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.1.9-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.1.9/Capta-2.1.9-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.2.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.0/Capta-2.2.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.0/Capta-2.2.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.2.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.0/Capta-2.2.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -30,6 +33,13 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.1.9
+
+- Corrigido: na revisão, o vídeo parava perto dos 21 s e pulava para o fim. Agora toca inteiro.
+- Revisar: clicar numa frase toca a frase, com a pessoa falando e a legenda por cima. A prévia do vídeo ficou maior.
+- "Ver o vídeo inteiro pronto" gera o vídeo todo (antes eram só 20 s).
+- Legenda: a prévia agora passa por todas as frases em sequência (ou repete só uma, pelo botão ao lado do play).
 
 ### 2.1.8
 
