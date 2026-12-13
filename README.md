@@ -2,19 +2,19 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.2.1
+## Novidades da versão 2.2.3
 
-- Vídeos deitados (horizontais) voltam a ficar certos: a letra da legenda não sai mais grande demais, as linhas não se sobrepõem e as prévias (Legenda e Abertura) mostram o vídeo deitado, não mais como se fosse em pé.
+- Barra lateral certa em janelas baixas (comum no Windows com a tela ampliada): o aviso de atualização e a fila de vídeos não ficam mais cortados. A barra agora rola por dentro e fica mais compacta.
 
 ## Baixar
 
-Versão atual: **2.2.1** · [todas as versões](../../releases)
+Versão atual: **2.2.3** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.2.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.1/Capta-2.2.1-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.1/Capta-2.2.1-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.2.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.1/Capta-2.2.1-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.2.3-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.3-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.2.3-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -27,6 +27,15 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.2.2
+
+- No CapCut, as palavras da legenda não ficam mais coladas quando você mexe no espaçamento entre letras (o CapCut agora recebe o espaço certo entre as palavras).
+- No CapCut, as entradas "Subir", "Subir desfocado", "Quicar" e "Deslizar" voltam a ter movimento (antes só apareciam, sem se mexer). Isso devolve a animação do estilo Contraste.
+
+### 2.2.1
+
+- Vídeos deitados (horizontais) voltam a ficar certos: a letra da legenda não sai mais grande demais, as linhas não se sobrepõem e as prévias (Legenda e Abertura) mostram o vídeo deitado, não mais como se fosse em pé.
 
 ### 2.2.0
 
