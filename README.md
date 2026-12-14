@@ -2,19 +2,22 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.2.3
+## Novidades da versão 2.2.4
 
-- Barra lateral certa em janelas baixas (comum no Windows com a tela ampliada): o aviso de atualização e a fila de vídeos não ficam mais cortados. A barra agora rola por dentro e fica mais compacta.
+- No CapCut, a entrada "Desfocado" (usada no Suave e no Contraste quando você escolhe ela) agora tem um leve zoom na entrada, em vez de só aparecer (o CapCut não faz desfoque).
+- Se o CapCut recusar as animações, o Capta agora avisa na tela de Exportar em vez de gerar o projeto sem animação em silêncio.
+- Vídeos que terminam em 1 quadro a mais que o arquivo não são mais recusados pelo CapCut.
+- Do 2.2.2: no CapCut, as palavras não ficam coladas com o espaçamento entre letras alterado, e "Subir", "Subir desfocado", "Quicar" e "Deslizar" voltam a ter movimento.
 
 ## Baixar
 
-Versão atual: **2.2.3** · [todas as versões](../../releases)
+Versão atual: **2.2.4** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.2.3-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.3-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.2.3-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.3/Capta-2.2.3-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.2.4-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.4-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.2.4-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -27,6 +30,10 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.2.3
+
+- Barra lateral certa em janelas baixas (comum no Windows com a tela ampliada): o aviso de atualização e a fila de vídeos não ficam mais cortados. A barra agora rola por dentro e fica mais compacta.
 
 ### 2.2.2
 
