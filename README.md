@@ -2,22 +2,23 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.2.4
+## Novidades da versão 2.3.0
 
-- No CapCut, a entrada "Desfocado" (usada no Suave e no Contraste quando você escolhe ela) agora tem um leve zoom na entrada, em vez de só aparecer (o CapCut não faz desfoque).
-- Se o CapCut recusar as animações, o Capta agora avisa na tela de Exportar em vez de gerar o projeto sem animação em silêncio.
-- Vídeos que terminam em 1 quadro a mais que o arquivo não são mais recusados pelo CapCut.
-- Do 2.2.2: no CapCut, as palavras não ficam coladas com o espaçamento entre letras alterado, e "Subir", "Subir desfocado", "Quicar" e "Deslizar" voltam a ter movimento.
+- 8 estilos novos de legenda: Duo Serifa, Revista Dourada, Cetim Serifado, Pulso Serifado (Sério), Herói Lima, Linha Seca, Salto Lateral (Impacto) e Rabisco + Impacto (Criativo), com animações medidas em vídeos de referência.
+- O Duo Serifa tem variações raras para não cansar: serifa sozinha, serifa em cima, palavra de apoio no canto, "escada" e uma piscada de vez em quando.
+- Saíram 9 estilos: Luxo, Lima, Manchete, Minúsculo, Karaokê, Caderno, Pílula, Encaixe e Editorial. Quem usava algum deles passa para o mais parecido.
+- Novas fontes no app: Neue Haas Grotesk Display e Apple Garamond.
+- Duas cores novas na paleta do destaque: vermelho e verde.
 
 ## Baixar
 
-Versão atual: **2.2.4** · [todas as versões](../../releases)
+Versão atual: **2.3.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.2.4-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.2.4-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.2.4-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.2.4/Capta-2.2.4-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.3.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.3.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.3.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -30,6 +31,21 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.2.5
+
+- Números falados não são mais somados por engano: "entre dois e três dias" continua assim (antes virava "Entre 5 dias"), e anos saem como "2024", sem ponto.
+- Vídeos sem fala (mudos, só música ou ruído) não ganham mais legendas inventadas como "Legenda por…": o Capta avisa que não encontrou fala e deixa o vídeo inteiro.
+- Marcas como "[Música]", "(risos)" e "♪" não viram mais legenda.
+- Vídeos com medida ímpar (como gravação de tela do iPhone) agora exportam em qualquer formato.
+- "Atualizar legendas" no CapCut não perde mais a palavra que começa bem em cima de um corte.
+
+### 2.2.4
+
+- No CapCut, a entrada "Desfocado" (usada no Suave e no Contraste quando você escolhe ela) agora tem um leve zoom na entrada, em vez de só aparecer (o CapCut não faz desfoque).
+- Se o CapCut recusar as animações, o Capta agora avisa na tela de Exportar em vez de gerar o projeto sem animação em silêncio.
+- Vídeos que terminam em 1 quadro a mais que o arquivo não são mais recusados pelo CapCut.
+- Do 2.2.2: no CapCut, as palavras não ficam coladas com o espaçamento entre letras alterado, e "Subir", "Subir desfocado", "Quicar" e "Deslizar" voltam a ter movimento.
 
 ### 2.2.3
 
