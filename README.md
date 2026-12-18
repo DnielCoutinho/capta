@@ -2,23 +2,19 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.3.0
+## Novidades da versão 2.3.1
 
-- 8 estilos novos de legenda: Duo Serifa, Revista Dourada, Cetim Serifado, Pulso Serifado (Sério), Herói Lima, Linha Seca, Salto Lateral (Impacto) e Rabisco + Impacto (Criativo), com animações medidas em vídeos de referência.
-- O Duo Serifa tem variações raras para não cansar: serifa sozinha, serifa em cima, palavra de apoio no canto, "escada" e uma piscada de vez em quando.
-- Saíram 9 estilos: Luxo, Lima, Manchete, Minúsculo, Karaokê, Caderno, Pílula, Encaixe e Editorial. Quem usava algum deles passa para o mais parecido.
-- Novas fontes no app: Neue Haas Grotesk Display e Apple Garamond.
-- Duas cores novas na paleta do destaque: vermelho e verde.
+- Corrigido o espaço entre as palavras nos estilos que usam a fonte Neue Haas (Pulso Serifado, Duo Serifa, Revista Dourada, Herói Lima, Linha Seca e Salto Lateral): antes algumas frases ficavam com as palavras quase coladas.
 
 ## Baixar
 
-Versão atual: **2.3.0** · [todas as versões](../../releases)
+Versão atual: **2.3.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.3.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.3.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.3.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.0/Capta-2.3.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.3.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.3.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.3.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -31,6 +27,14 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.3.0
+
+- 8 estilos novos de legenda: Duo Serifa, Revista Dourada, Cetim Serifado, Pulso Serifado (Sério), Herói Lima, Linha Seca, Salto Lateral (Impacto) e Rabisco + Impacto (Criativo), com animações medidas em vídeos de referência.
+- O Duo Serifa tem variações raras para não cansar: serifa sozinha, serifa em cima, palavra de apoio no canto, "escada" e uma piscada de vez em quando.
+- Saíram 9 estilos: Luxo, Lima, Manchete, Minúsculo, Karaokê, Caderno, Pílula, Encaixe e Editorial. Quem usava algum deles passa para o mais parecido.
+- Novas fontes no app: Neue Haas Grotesk Display e Apple Garamond.
+- Duas cores novas na paleta do destaque: vermelho e verde.
 
 ### 2.2.5
 
