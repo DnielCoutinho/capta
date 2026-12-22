@@ -2,19 +2,31 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.3.1
+## Novidades da versão 2.4.0
 
-- Corrigido o espaço entre as palavras nos estilos que usam a fonte Neue Haas (Pulso Serifado, Duo Serifa, Revista Dourada, Herói Lima, Linha Seca e Salto Lateral): antes algumas frases ficavam com as palavras quase coladas.
+- Visual novo, em preto: os passos ficam no alto, o vídeo sempre no centro e a linha do tempo embaixo.
+- Linha do tempo editável: arraste ou estique uma palavra para mudar quando a legenda aparece, mude as pontas de um corte, corte onde quiser e desfaça tudo com um clique.
+- Estilos de legenda em quadrados animados, com a frase dividida em linhas como fica no vídeo.
+- Ajustes da legenda em três abas: Texto, Visual e Animação.
+- Revisar mostra só o que precisa do seu olhar: palavras em dúvida, cortes, pausas, repetições e vícios de fala. Dá para aprovar item por item.
+- Cada ritmo de corte já mostra quanto tempo o vídeo vai ter.
+- Cada palavra pode ter cor e tamanho próprios.
+- Quando uma palavra tirada está colada nas vizinhas, o Capta avisa que a voz continua e deixa você cortar mesmo assim.
+- Explicações curtas, com um "i" para saber mais ao passar o mouse.
+- Ao mudar o formato do vídeo (4:5, 1:1), a cabeça não sai mais cortada e a legenda não cobre mais a boca.
+- A etapa Abertura saiu, e o título de gancho também. Emojis, números e som agora ficam em Cortes e zoom.
+- Vídeos com música de fundo: a legenda agora acompanha a fala, sem adiantar nem atrasar. Trabalhos já feitos são corrigidos ao abrir
+- No estilo Brasa, as frases longas trocam de tela em lugares que fazem sentido
 
 ## Baixar
 
-Versão atual: **2.3.1** · [todas as versões](../../releases)
+Versão atual: **2.4.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.3.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.3.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.3.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.3.1/Capta-2.3.1-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.4.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.4.0/Capta-2.4.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.4.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.0/Capta-2.4.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.4.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.0/Capta-2.4.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -27,6 +39,21 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.3.2
+
+- Cancelar uma exportação não estraga mais um vídeo antigo com o mesmo nome: o arquivo só é trocado quando o novo fica pronto.
+- Na fila, vídeos com o mesmo nome não se substituem mais: o segundo sai como "(2)".
+- Trocar o idioma da fala não mistura mais as correções antigas com o texto novo, e funciona também durante a preparação.
+- O título de gancho não passa mais de um vídeo para o outro.
+- Se o vídeo original mudou de lugar, o Capta avisa e deixa você mostrar onde ele está.
+- Seus trabalhos ficam mais protegidos contra queda de energia, e os mais antigos voltam a aparecer em "Mostrar mais".
+- O Capta pergunta antes de fechar quando há um vídeo sendo preparado ou exportado.
+- Mensagens de erro mais claras, e a aba "Posição" não fica mais cortada.
+
+### 2.3.1
+
+- Corrigido o espaço entre as palavras nos estilos que usam a fonte Neue Haas (Pulso Serifado, Duo Serifa, Revista Dourada, Herói Lima, Linha Seca e Salto Lateral): antes algumas frases ficavam com as palavras quase coladas.
 
 ### 2.3.0
 
