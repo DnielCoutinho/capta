@@ -2,21 +2,21 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.4.1
+## Novidades da versão 2.4.2
 
-- A janela de atualização cabe em qualquer tela: os botões ficam sempre à vista e a lista de novidades rola.
-- O Capta abre no tamanho certo em notebooks com a tela pequena ou ampliada, sem ficar atrás da barra de tarefas.
-- Telas baixas: mais espaço para o vídeo e os painéis.
+- Os interruptores Contorno, Sombra e Fundo, na etapa Legenda, voltam a ligar e desligar com um clique.
+- O mesmo conserto em Tirar vícios de fala, Emojis, Números, Som e Mostrar na legenda.
+- A barra do topo, com as etapas e o botão Continuar, não some mais ao mexer num interruptor.
 
 ## Baixar
 
-Versão atual: **2.4.1** · [todas as versões](../../releases)
+Versão atual: **2.4.2** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.4.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.4.1/Capta-2.4.1-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.4.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.1/Capta-2.4.1-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.4.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.1/Capta-2.4.1-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.4.2-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.4.2/Capta-2.4.2-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.4.2-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.2/Capta-2.4.2-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.4.2-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.2/Capta-2.4.2-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -29,6 +29,12 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.4.1
+
+- A janela de atualização cabe em qualquer tela: os botões ficam sempre à vista e a lista de novidades rola.
+- O Capta abre no tamanho certo em notebooks com a tela pequena ou ampliada, sem ficar atrás da barra de tarefas.
+- Telas baixas: mais espaço para o vídeo e os painéis.
 
 ### 2.4.0
 
