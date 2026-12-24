@@ -2,23 +2,30 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.4.3
+## Novidades da versão 2.5.0
 
-- Fala rápida: as legendas trocam menos e ficam mais tempo na tela, para dar tempo de ler.
-- A última palavra de cada frase não pisca mais: ela aparece junto da anterior quando a pessoa fala rápido.
-- As frases quebram em lugares melhores na fala rápida ("você encontra / essa praticidade").
-- No estilo Uma por vez, palavrinhas como "a" e "de" entram junto da próxima quando seriam rápidas demais.
-- No estilo Sublinhado, o risco some junto com a palavra.
+- Desfazer vale para tudo: ritmo, estilo, cores, tamanho e os outros ajustes, além de palavras e cortes.
+- Revisar tem a aba Texto, com a fala inteira. Dois cliques numa palavra corrigem ali mesmo.
+- A barra de espaço toca e pausa o vídeo mesmo depois de clicar num botão.
+- As setas mudam de palavra e Enter corrige.
+- Revisar mostra só o que precisa de você, e o alto da tela diz quantos itens faltam.
+- Linha do tempo: palavras maiores, botão Ver tudo e Tirar um trecho.
+- Cada ritmo de corte mostra quanto tempo tira do vídeo.
+- O vídeo montado com tudo abre ao lado do play, em Revisar e em Exportar.
+- As miniaturas do zoom mostram o rosto inteiro, e os formatos aparecem sempre com o nome.
+- O botão de exportar diz o que vai acontecer: Salvar vídeo, Criar projeto ou Atualizar legendas.
+- Se o vídeo original mudou de lugar, o Capta oferece procurar o arquivo.
+- Soltar um vídeo em qualquer etapa pergunta se você quer abrir.
 
 ## Baixar
 
-Versão atual: **2.4.3** · [todas as versões](../../releases)
+Versão atual: **2.5.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.4.3-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.4.3/Capta-2.4.3-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.4.3-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.3/Capta-2.4.3-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.4.3-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.4.3/Capta-2.4.3-mac-x64.dmg) |
+| Windows 64 bits | [Capta-2.5.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.5.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.5.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -31,6 +38,14 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.4.3
+
+- Fala rápida: as legendas trocam menos e ficam mais tempo na tela, para dar tempo de ler.
+- A última palavra de cada frase não pisca mais: ela aparece junto da anterior quando a pessoa fala rápido.
+- As frases quebram em lugares melhores na fala rápida ("você encontra / essa praticidade").
+- No estilo Uma por vez, palavrinhas como "a" e "de" entram junto da próxima quando seriam rápidas demais.
+- No estilo Sublinhado, o risco some junto com a palavra.
 
 ### 2.4.2
 
