@@ -2,7 +2,38 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.5.0
+## Novidades da versão 2.6.0
+
+- Projetos: separe os vídeos por cliente ou assunto. Crie um projeto, entre nele e os vídeos novos ficam lá dentro.
+- Cada projeto guarda o seu jeito: um vídeo novo já começa com a legenda, os cortes e o zoom do último vídeo daquele projeto.
+- Para mudar um vídeo de projeto, passe o mouse nele e clique na pasta.
+- A fila também coloca os vídeos no projeto aberto.
+- Apagar um projeto não apaga os vídeos dele.
+- Conserto: a fila funciona sem nenhum vídeo aberto também para quem baixou só o modelo mais preciso.
+
+## Baixar
+
+Versão atual: **2.6.0** · [todas as versões](../../releases)
+
+| Computador | Arquivo |
+|---|---|
+| Windows 64 bits | [Capta-2.6.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-2.6.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-2.6.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-mac-x64.dmg) |
+
+**Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+
+**Mac:** abra o .dmg e arraste o app para Aplicativos. Na primeira abertura, clique com o botão direito no app e escolha **Abrir**.
+
+Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de transcrição (cerca de 500 MB) uma única vez.
+
+## Atualizações
+
+A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
+
+## Versões anteriores
+
+### 2.5.0
 
 - Desfazer vale para tudo: ritmo, estilo, cores, tamanho e os outros ajustes, além de palavras e cortes.
 - Revisar tem a aba Texto, com a fala inteira. Dois cliques numa palavra corrigem ali mesmo.
@@ -16,28 +47,6 @@ Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos vertic
 - O botão de exportar diz o que vai acontecer: Salvar vídeo, Criar projeto ou Atualizar legendas.
 - Se o vídeo original mudou de lugar, o Capta oferece procurar o arquivo.
 - Soltar um vídeo em qualquer etapa pergunta se você quer abrir.
-
-## Baixar
-
-Versão atual: **2.5.0** · [todas as versões](../../releases)
-
-| Computador | Arquivo |
-|---|---|
-| Windows 64 bits | [Capta-2.5.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.5.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.5.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.5.0/Capta-2.5.0-mac-x64.dmg) |
-
-**Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
-
-**Mac:** abra o .dmg e arraste o app para Aplicativos. Na primeira abertura, clique com o botão direito no app e escolha **Abrir**.
-
-Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de transcrição (cerca de 500 MB) uma única vez.
-
-## Atualizações
-
-A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
-
-## Versões anteriores
 
 ### 2.4.3
 
