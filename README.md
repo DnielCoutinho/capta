@@ -2,24 +2,25 @@
 
 Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos verticais, com exportação para o CapCut (projeto editável), para vídeo ou para SRT. Tudo roda no seu computador: seus vídeos não são enviados para lugar nenhum.
 
-## Novidades da versão 2.6.0
+O Capta precisa de uma licença, com pagamento único: **[capta.services](https://capta.services)**. Baixar é livre; para usar, entre com o e-mail da compra.
 
-- Projetos: separe os vídeos por cliente ou assunto. Crie um projeto, entre nele e os vídeos novos ficam lá dentro.
-- Cada projeto guarda o seu jeito: um vídeo novo já começa com a legenda, os cortes e o zoom do último vídeo daquele projeto.
-- Para mudar um vídeo de projeto, passe o mouse nele e clique na pasta.
-- A fila também coloca os vídeos no projeto aberto.
-- Apagar um projeto não apaga os vídeos dele.
-- Conserto: a fila funciona sem nenhum vídeo aberto também para quem baixou só o modelo mais preciso.
+## Novidades da versão 3.0.0
+
+- O Capta agora tem conta e licença. Ao abrir, crie a sua conta com o seu e-mail e digite o código que você recebe.
+- Quem comprou usa o mesmo e-mail da compra, e a licença é liberada sozinha.
+- A licença é vitalícia, vale em 2 computadores e inclui as atualizações.
+- Dá para usar por até 7 dias sem internet. Os vídeos continuam sendo feitos só no seu computador.
+- Em Minha conta você vê os seus computadores e pode desconectar um deles.
 
 ## Baixar
 
-Versão atual: **2.6.0** · [todas as versões](../../releases)
+Versão atual: **3.0.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-2.6.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-2.6.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-2.6.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v2.6.0/Capta-2.6.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-3.0.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-3.0.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-3.0.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -32,6 +33,15 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 2.6.0
+
+- Projetos: separe os vídeos por cliente ou assunto. Crie um projeto, entre nele e os vídeos novos ficam lá dentro.
+- Cada projeto guarda o seu jeito: um vídeo novo já começa com a legenda, os cortes e o zoom do último vídeo daquele projeto.
+- Para mudar um vídeo de projeto, passe o mouse nele e clique na pasta.
+- A fila também coloca os vídeos no projeto aberto.
+- Apagar um projeto não apaga os vídeos dele.
+- Conserto: a fila funciona sem nenhum vídeo aberto também para quem baixou só o modelo mais preciso.
 
 ### 2.5.0
 
