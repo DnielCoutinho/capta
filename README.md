@@ -4,23 +4,24 @@ Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos vertic
 
 O Capta precisa de uma licença, com pagamento único: **[capta.services](https://capta.services)**. Baixar é livre; para usar, entre com o e-mail da compra.
 
-## Novidades da versão 3.0.0
+## Novidades da versão 3.1.0
 
-- O Capta agora tem conta e licença. Ao abrir, crie a sua conta com o seu e-mail e digite o código que você recebe.
-- Quem comprou usa o mesmo e-mail da compra, e a licença é liberada sozinha.
-- A licença é vitalícia, vale em 2 computadores e inclui as atualizações.
-- Dá para usar por até 7 dias sem internet. Os vídeos continuam sendo feitos só no seu computador.
-- Em Minha conta você vê os seus computadores e pode desconectar um deles.
+- Estilo novo: Peso Duplo, todo em branco, com letra fina e palavra forte grossa.
+- Marca-texto refeito: a palavra cai grande e a faixa cresce atrás dela.
+- Duo Serifa, Herói Lima e Rabisco: leitura na ordem da fala e linhas mais juntas.
+- Blocos: continua variando, mas sempre da esquerda para a direita.
+- As telas quebram melhor a frase no Peso Duplo, Marca-texto, Duo Serifa, Herói Lima e Rabisco.
+- Vídeos já feitos com esses estilos aparecem no formato novo quando você abre de novo no Capta.
 
 ## Baixar
 
-Versão atual: **3.0.0** · [todas as versões](../../releases)
+Versão atual: **3.1.0** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-3.0.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-3.0.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-3.0.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.0.0/Capta-3.0.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-3.1.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-3.1.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-mac-arm64.dmg) |
+| Mac Intel | [Capta-3.1.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -33,6 +34,14 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 3.0.0
+
+- O Capta agora tem conta e licença. Ao abrir, crie a sua conta com o seu e-mail e digite o código que você recebe.
+- Quem comprou usa o mesmo e-mail da compra, e a licença é liberada sozinha.
+- A licença é vitalícia, vale em 2 computadores e inclui as atualizações.
+- Dá para usar por até 7 dias sem internet. Os vídeos continuam sendo feitos só no seu computador.
+- Em Minha conta você vê os seus computadores e pode desconectar um deles.
 
 ### 2.6.0
 
