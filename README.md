@@ -4,24 +4,21 @@ Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos vertic
 
 O Capta precisa de uma licença, com pagamento único: **[capta.services](https://capta.services)**. Baixar é livre; para usar, entre com o e-mail da compra.
 
-## Novidades da versão 3.1.0
+## Novidades da versão 3.1.1
 
-- Estilo novo: Peso Duplo, todo em branco, com letra fina e palavra forte grossa.
-- Marca-texto refeito: a palavra cai grande e a faixa cresce atrás dela.
-- Duo Serifa, Herói Lima e Rabisco: leitura na ordem da fala e linhas mais juntas.
-- Blocos: continua variando, mas sempre da esquerda para a direita.
-- As telas quebram melhor a frase no Peso Duplo, Marca-texto, Duo Serifa, Herói Lima e Rabisco.
-- Vídeos já feitos com esses estilos aparecem no formato novo quando você abre de novo no Capta.
+- Exportar para o CapCut volta a funcionar com o CapCut 10.
+- Linha do tempo: ao arrastar até a beirada, ela anda junto, até o começo ou o fim do vídeo.
+- Afastar a linha do tempo para quando o vídeo inteiro cabe na tela, sem encolher além disso.
 
 ## Baixar
 
-Versão atual: **3.1.0** · [todas as versões](../../releases)
+Versão atual: **3.1.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-3.1.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-3.1.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-3.1.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.0/Capta-3.1.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-3.1.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.1.1/Capta-3.1.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-3.1.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.1/Capta-3.1.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-3.1.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.1.1/Capta-3.1.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -34,6 +31,15 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 3.1.0
+
+- Estilo novo: Peso Duplo, todo em branco, com letra fina e palavra forte grossa.
+- Marca-texto refeito: a palavra cai grande e a faixa cresce atrás dela.
+- Duo Serifa, Herói Lima e Rabisco: leitura na ordem da fala e linhas mais juntas.
+- Blocos: continua variando, mas sempre da esquerda para a direita.
+- As telas quebram melhor a frase no Peso Duplo, Marca-texto, Duo Serifa, Herói Lima e Rabisco.
+- Vídeos já feitos com esses estilos aparecem no formato novo quando você abre de novo no Capta.
 
 ### 3.0.0
 
