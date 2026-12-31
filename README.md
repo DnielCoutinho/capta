@@ -4,28 +4,22 @@ Legendas dinâmicas, cortes de silêncio e zoom automáticos para vídeos vertic
 
 O Capta precisa de uma licença, com pagamento único: **[capta.services](https://capta.services)**. Baixar é livre; para usar, entre com o e-mail da compra.
 
-## Novidades da versão 3.2.0
+## Novidades da versão 3.2.1
 
-- Dá para mudar o nome do vídeo, na tela inicial ou em Exportar. O projeto do CapCut e os arquivos salvos saem com esse nome.
-- No CapCut, a legenda sai do mesmo tamanho que aparece no Capta. Antes, conforme a fonte, a letra ficava menor ou maior e o espaço entre as palavras saía errado.
-- No CapCut, o espaço entre as letras e o traço do estilo Anotação ficam mais fiéis ao Capta, e o projeto ocupa metade do espaço no disco.
-- O zoom troca exatamente na emenda do corte. Antes, a imagem podia piscar por um instante, e a fala escorregava um pouco em vídeos com muitos cortes.
-- Linha do tempo: a roda do mouse anda para os lados, Home e End vão para o começo e o fim, e "Ver tudo" mostra o vídeo inteiro.
-- Vídeos longos e com muitos cortes voltam a ser preparados e exportados até o fim.
-- Dá para cancelar a exportação para o CapCut, sem sobrar projeto pela metade.
-- A legenda fica no tempo certo em vídeos em que o som começa depois da imagem.
-- Downloads avisam quando a internet cai ou o disco enche, em vez de ficar parados.
-- Exportar o mesmo vídeo de novo para o CapCut cria um projeto com "(2)" no nome, para você não confundir os dois.
+- Dá para destacar duas ou mais palavras na mesma tela. Destacar outra palavra não apaga mais o primeiro destaque.
+- Blocos: a frase sempre começa pela esquerda e segue para a direita. Vídeos já feitos com ele mudam ao abrir de novo no Capta.
+- O aviso de atualização diz "Atualizar para a versão nova", para não parecer a versão que você já tem.
+- Em telas menores, os botões Continuar e Salvar vídeo não ficam mais cortados.
 
 ## Baixar
 
-Versão atual: **3.2.0** · [todas as versões](../../releases)
+Versão atual: **3.2.1** · [todas as versões](../../releases)
 
 | Computador | Arquivo |
 |---|---|
-| Windows 64 bits | [Capta-3.2.0-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.2.0/Capta-3.2.0-windows-setup.exe) |
-| Mac com chip M1, M2, M3 ou M4 | [Capta-3.2.0-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.2.0/Capta-3.2.0-mac-arm64.dmg) |
-| Mac Intel | [Capta-3.2.0-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.2.0/Capta-3.2.0-mac-x64.dmg) |
+| Windows 64 bits | [Capta-3.2.1-windows-setup.exe](https://github.com/DnielCoutinho/capta/releases/download/v3.2.1/Capta-3.2.1-windows-setup.exe) |
+| Mac com chip M1, M2, M3 ou M4 | [Capta-3.2.1-mac-arm64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.2.1/Capta-3.2.1-mac-arm64.dmg) |
+| Mac Intel | [Capta-3.2.1-mac-x64.dmg](https://github.com/DnielCoutinho/capta/releases/download/v3.2.1/Capta-3.2.1-mac-x64.dmg) |
 
 **Windows:** dê dois cliques no `windows-setup.exe` e siga o instalador. O app aparece na área de trabalho e no menu Iniciar. Se aparecer o aviso azul "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
@@ -38,6 +32,19 @@ Na primeira abertura, o app confere tudo o que precisa e baixa o modelo de trans
 A partir da versão 1.1.0, o próprio app avisa quando sai uma versão nova e instala com um clique. Seus trabalhos e o modelo de transcrição são mantidos.
 
 ## Versões anteriores
+
+### 3.2.0
+
+- Dá para mudar o nome do vídeo, na tela inicial ou em Exportar. O projeto do CapCut e os arquivos salvos saem com esse nome.
+- No CapCut, a legenda sai do mesmo tamanho que aparece no Capta. Antes, conforme a fonte, a letra ficava menor ou maior e o espaço entre as palavras saía errado.
+- No CapCut, o espaço entre as letras e o traço do estilo Anotação ficam mais fiéis ao Capta, e o projeto ocupa metade do espaço no disco.
+- O zoom troca exatamente na emenda do corte. Antes, a imagem podia piscar por um instante, e a fala escorregava um pouco em vídeos com muitos cortes.
+- Linha do tempo: a roda do mouse anda para os lados, Home e End vão para o começo e o fim, e "Ver tudo" mostra o vídeo inteiro.
+- Vídeos longos e com muitos cortes voltam a ser preparados e exportados até o fim.
+- Dá para cancelar a exportação para o CapCut, sem sobrar projeto pela metade.
+- A legenda fica no tempo certo em vídeos em que o som começa depois da imagem.
+- Downloads avisam quando a internet cai ou o disco enche, em vez de ficar parados.
+- Exportar o mesmo vídeo de novo para o CapCut cria um projeto com "(2)" no nome, para você não confundir os dois.
 
 ### 3.1.1
 
